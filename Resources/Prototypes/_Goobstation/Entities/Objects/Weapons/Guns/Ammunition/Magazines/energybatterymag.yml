@@ -42,7 +42,7 @@
       map: [ "enum.GunVisualLayers.Base" ]
   - type: BatteryAmmoProvider
     proto: RifleBulletEnergyGunDisabler
-    fireCost: 25 # only real magfed with disabler bolts
+    fireCost: 50
 
 - type: entity
   id: EnergyMagRifleIon
@@ -62,15 +62,12 @@
   id: EnergyMagRifleOverchargeLethal
   parent: [ EnergyRifleMagBase, BaseSecurityContraband ]
   name: energy rifle magazine (overcharge)
-  description: The power converter on this magazine has been modified to shot even more powerfull bolt in exchange for more power consumption.
+  description: The power converter on this magazine has been modified to shot even more powerfull bolt in exchanged of more power consumption.
   components:
   - type: Sprite
     layers:
     - state: erifle_overcharge
       map: [ "enum.GunVisualLayers.Base" ]
-  - type: Battery
-    maxCharge: 2000
-    startingCharge: 2000
   - type: BatteryAmmoProvider
     proto: RifleBulletEnergyGunOverchargeLethal
-    fireCost: 100 #consistency with new magfeds
+    fireCost: 66 #15 shot hopefully
